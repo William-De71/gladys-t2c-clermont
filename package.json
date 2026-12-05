@@ -1,0 +1,46 @@
+{
+  "name": "gladys-t2c-clermont",
+  "version": "0.1.0",
+  "private": true,
+  "description": "External Gladys Assistant integration for T2C, the tram and buses of Clermont-Ferrand: real-time departures, delays and cancellations at your stops, scenes and a dashboard widget.",
+  "homepage": "https://github.com/William-De71/gladys-t2c-clermont",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/William-De71/gladys-t2c-clermont.git"
+  },
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@gladysassistant/integration-sdk": "^0.16.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "gladys-assistant",
+    "gladys-assistant-integration",
+    "t2c",
+    "clermont-ferrand",
+    "gtfs-realtime",
+    "public-transport",
+    "tram",
+    "bus",
+    "clermont-auvergne-metropole",
+    "home-automation"
+  ]
+}

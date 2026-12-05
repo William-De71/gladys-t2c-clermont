@@ -1,0 +1,346 @@
+{
+  "version": "0.1.0",
+  "devices": {
+    "stopWithLine": {
+      "external_id": "ext:t2c-clermont:stop:jaude_a_les-vergnes",
+      "should_poll": false,
+      "params": ["T2C_STOP", "T2C_LINE", "T2C_DIRECTION"],
+      "features": [
+        {
+          "external_id": "ext:t2c-clermont:stop:jaude_a_les-vergnes:next",
+          "category": "text",
+          "type": "text",
+          "min": 0,
+          "max": 0,
+          "read_only": true,
+          "has_feedback": false
+        },
+        {
+          "external_id": "ext:t2c-clermont:stop:jaude_a_les-vergnes:wait",
+          "category": "duration",
+          "type": "integer",
+          "unit": "minutes",
+          "min": 0,
+          "max": 180,
+          "read_only": true,
+          "has_feedback": false
+        },
+        {
+          "external_id": "ext:t2c-clermont:stop:jaude_a_les-vergnes:following",
+          "category": "duration",
+          "type": "integer",
+          "unit": "minutes",
+          "min": 0,
+          "max": 180,
+          "read_only": true,
+          "has_feedback": false
+        },
+        {
+          "external_id": "ext:t2c-clermont:stop:jaude_a_les-vergnes:delay",
+          "category": "duration",
+          "type": "integer",
+          "unit": "minutes",
+          "min": 0,
+          "max": 120,
+          "read_only": true,
+          "has_feedback": false
+        }
+      ]
+    },
+    "stopWithBusLine": {
+      "external_id": "ext:t2c-clermont:stop:1er-mai_e1",
+      "should_poll": false,
+      "params": ["T2C_STOP", "T2C_LINE"],
+      "features": [
+        {
+          "external_id": "ext:t2c-clermont:stop:1er-mai_e1:next",
+          "category": "text",
+          "type": "text",
+          "min": 0,
+          "max": 0,
+          "read_only": true,
+          "has_feedback": false
+        },
+        {
+          "external_id": "ext:t2c-clermont:stop:1er-mai_e1:wait",
+          "category": "duration",
+          "type": "integer",
+          "unit": "minutes",
+          "min": 0,
+          "max": 180,
+          "read_only": true,
+          "has_feedback": false
+        },
+        {
+          "external_id": "ext:t2c-clermont:stop:1er-mai_e1:following",
+          "category": "duration",
+          "type": "integer",
+          "unit": "minutes",
+          "min": 0,
+          "max": 180,
+          "read_only": true,
+          "has_feedback": false
+        },
+        {
+          "external_id": "ext:t2c-clermont:stop:1er-mai_e1:delay",
+          "category": "duration",
+          "type": "integer",
+          "unit": "minutes",
+          "min": 0,
+          "max": 120,
+          "read_only": true,
+          "has_feedback": false
+        }
+      ]
+    },
+    "stop": {
+      "external_id": "ext:t2c-clermont:stop:carnot",
+      "should_poll": false,
+      "params": ["T2C_STOP"],
+      "features": [
+        {
+          "external_id": "ext:t2c-clermont:stop:carnot:next",
+          "category": "text",
+          "type": "text",
+          "min": 0,
+          "max": 0,
+          "read_only": true,
+          "has_feedback": false
+        },
+        {
+          "external_id": "ext:t2c-clermont:stop:carnot:wait",
+          "category": "duration",
+          "type": "integer",
+          "unit": "minutes",
+          "min": 0,
+          "max": 180,
+          "read_only": true,
+          "has_feedback": false
+        },
+        {
+          "external_id": "ext:t2c-clermont:stop:carnot:following",
+          "category": "duration",
+          "type": "integer",
+          "unit": "minutes",
+          "min": 0,
+          "max": 180,
+          "read_only": true,
+          "has_feedback": false
+        },
+        {
+          "external_id": "ext:t2c-clermont:stop:carnot:delay",
+          "category": "duration",
+          "type": "integer",
+          "unit": "minutes",
+          "min": 0,
+          "max": 120,
+          "read_only": true,
+          "has_feedback": false
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "actions": [
+      "test_connection",
+      "search_stop",
+      "add_stop",
+      "remove_stop",
+      "list_stops",
+      "diagnostic"
+    ],
+    "config_schema": [
+      {
+        "key": "intro",
+        "type": "section"
+      },
+      {
+        "key": "stop_1_section",
+        "type": "section"
+      },
+      {
+        "key": "stop_1",
+        "type": "string"
+      },
+      {
+        "key": "stop_1_line",
+        "type": "string"
+      },
+      {
+        "key": "stop_1_direction",
+        "type": "string"
+      },
+      {
+        "key": "stop_2_section",
+        "type": "section"
+      },
+      {
+        "key": "stop_2",
+        "type": "string"
+      },
+      {
+        "key": "stop_2_line",
+        "type": "string"
+      },
+      {
+        "key": "stop_2_direction",
+        "type": "string"
+      },
+      {
+        "key": "stop_3_section",
+        "type": "section"
+      },
+      {
+        "key": "stop_3",
+        "type": "string"
+      },
+      {
+        "key": "stop_3_line",
+        "type": "string"
+      },
+      {
+        "key": "stop_3_direction",
+        "type": "string"
+      },
+      {
+        "key": "options_section",
+        "type": "section"
+      },
+      {
+        "key": "interval",
+        "type": "select"
+      },
+      {
+        "key": "language",
+        "type": "select"
+      }
+    ],
+    "scene_triggers": [
+      {
+        "key": "departure_soon",
+        "fields": [
+          {
+            "key": "stop",
+            "options": []
+          },
+          {
+            "key": "minutes",
+            "options": ["2", "3", "5", "10", "15", "20"]
+          }
+        ],
+        "variables": [
+          {
+            "key": "stop_name",
+            "type": "string"
+          },
+          {
+            "key": "line",
+            "type": "string"
+          },
+          {
+            "key": "destination",
+            "type": "string"
+          },
+          {
+            "key": "time",
+            "type": "string"
+          },
+          {
+            "key": "delay_minutes",
+            "type": "number"
+          },
+          {
+            "key": "summary",
+            "type": "string"
+          }
+        ]
+      },
+      {
+        "key": "departure_cancelled",
+        "fields": [
+          {
+            "key": "stop",
+            "options": []
+          }
+        ],
+        "variables": [
+          {
+            "key": "stop_name",
+            "type": "string"
+          },
+          {
+            "key": "line",
+            "type": "string"
+          },
+          {
+            "key": "destination",
+            "type": "string"
+          },
+          {
+            "key": "time",
+            "type": "string"
+          },
+          {
+            "key": "summary",
+            "type": "string"
+          }
+        ]
+      }
+    ],
+    "scene_actions": [
+      {
+        "key": "get_next_departures",
+        "fields": ["stop"],
+        "outputs": [
+          {
+            "key": "stop_name",
+            "type": "string"
+          },
+          {
+            "key": "found",
+            "type": "boolean"
+          },
+          {
+            "key": "line",
+            "type": "string"
+          },
+          {
+            "key": "destination",
+            "type": "string"
+          },
+          {
+            "key": "minutes",
+            "type": "number"
+          },
+          {
+            "key": "time",
+            "type": "string"
+          },
+          {
+            "key": "realtime",
+            "type": "boolean"
+          },
+          {
+            "key": "delay_minutes",
+            "type": "number"
+          },
+          {
+            "key": "following_minutes",
+            "type": "number"
+          },
+          {
+            "key": "summary",
+            "type": "string"
+          }
+        ]
+      }
+    ],
+    "widgets": [
+      {
+        "key": "departures",
+        "settings": ["stop", "stops", "stop_name", "line", "count"],
+        "options": {}
+      }
+    ]
+  }
+}

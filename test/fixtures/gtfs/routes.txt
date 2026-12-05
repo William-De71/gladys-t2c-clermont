@@ -1,0 +1,11 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_url,route_color,route_text_color,route_sort_order
+A,6192453782601729,A,A,Ligne A,0,,a81815,ffffff,
+B,6192453782601729,B,B,Ligne B,3,,0069b4,ffffff,2
+C,6192453782601729,C,C,Ligne C,3,,008c3c,ffffff,3
+3,6192453782601729,E1,E1,Ligne E1,3,,fdc300,000000,5
+4,6192453782601729,E2,E2,Ligne E2,3,,65b32e,ffffff,6
+9,6192453782601729,E4,E4,Ligne E4,3,,ef7d00,ffffff,8
+36,6192453782601729,E5,E5,Ligne E5,3,,e94190,ffffff,9
+10,6192453782601729,S11,S11,Ligne S11,3,,00afcb,ffffff,13
+8,6192453782601729,S12,S12,Ligne S12,3,,e973a9,ffffff,14
+12,6192453782601729,S14,S14,Ligne S14,3,,855693,ffffff,16

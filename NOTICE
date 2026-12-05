@@ -1,0 +1,18 @@
+Gladys T2C Clermont-Ferrand integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS) and the real-time trip updates (GTFS-RT) come from the
+open data of T2C, the public transport network of Clermont-Ferrand, published
+by Clermont Auvergne Métropole (SMTC-AC) on
+https://opendata.clermontmetropole.eu/explore/dataset/gtfs-smtc/ and
+https://transport.data.gouv.fr/datasets/syndicat-mixte-des-transports-en-commun-de-lagglomeration-clermontoise-smtc-ac-reseau-t2c-gtfs-gtfs-rt
+under the Licence Ouverte / Open Licence 2.0 (Etalab):
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/. Source: T2C,
+Clermont Auvergne Métropole. The widgets show the source (T2C) and the time of
+each reading. The files under test/fixtures are extracts of these data, kept
+under the same licence.
+
+This community integration is not affiliated with, endorsed or sponsored by
+T2C or Clermont Auvergne Métropole.
